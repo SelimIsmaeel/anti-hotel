@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Available Rooms & Suites - Anti Luxury Hotel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/room.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Anti</a></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="rooms.html" class="active">Rooms</a></li>
+        <li><a href="index.html#offers">Offers</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <span class="phone"><i class="fas fa-phone-alt"></i> +880 1234 567890</span>
+      <a href="booking.html" class="btn btn-primary">Book Now</a>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>Our Rooms & Suites</h1>
+    <p>Find the perfect accommodations tailored to your comfort and style.</p>
+  </section>
+
+  <!-- Rooms Listing Section -->
+  <section class="container">
+    
+    <!-- Filter Controls -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">All Rooms</button>
+        <button class="filter-btn" data-filter="deluxe">Deluxe</button>
+        <button class="filter-btn" data-filter="suite">Suites</button>
+        <button class="filter-btn" data-filter="villa">Villas</button>
+      </div>
+      <div class="sort-group">
+        <label for="price-sort">Sort by:</label>
+        <select id="price-sort">
+          <option value="default">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Rooms Grid -->
+    <div class="cards-grid" id="rooms-grid">
+
+      <!-- Room 1 -->
+      <div class="room-card" data-category="deluxe" data-price="90">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=500&q=80" alt="Deluxe Room">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Deluxe Room</h3>
+            <span class="price">$90 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Ideal for solo travelers or couples seeking cozy luxury with a city or garden view.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 2 Guests</span>
+            <span><i class="fas fa-bed"></i> 1 Bed</span>
+            <span><i class="fas fa-vector-square"></i> 35m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 2 -->
+      <div class="room-card" data-category="suite" data-price="140">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=500&q=80" alt="Executive Suite">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Executive Suite</h3>
+            <span class="price">$140 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Features a separate living area, work desk, and stunning panoramic views.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 2 Guests</span>
+            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+            <span><i class="fas fa-vector-square"></i> 45m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 3 -->
+      <div class="room-card" data-category="suite" data-price="180">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=500&q=80" alt="Family Suite">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Family Suite</h3>
+            <span class="price">$180 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Spacious accommodation designed for families, featuring interconnected bedrooms.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 4 Guests</span>
+            <span><i class="fas fa-bed"></i> 2 Beds</span>
+            <span><i class="fas fa-vector-square"></i> 60m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 4 -->
+      <div class="room-card" data-category="deluxe" data-price="110">
+        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=500&q=80" alt="Ocean Deluxe">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Ocean View Deluxe</h3>
+            <span class="price">$110 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Wake up to breathtaking oceanfront vistas with a private ocean-facing balcony.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 2 Guests</span>
+            <span><i class="fas fa-bed"></i> 1 Bed</span>
+            <span><i class="fas fa-vector-square"></i> 38m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 5 -->
+      <div class="room-card" data-category="villa" data-price="250">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=500&q=80" alt="Beachfront Villa">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Beachfront Villa</h3>
+            <span class="price">$250 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Ultimate privacy with direct beach access, a personal plunge pool, and dedicated butler service.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 2 Guests</span>
+            <span><i class="fas fa-bed"></i> 1 King Bed</span>
+            <span><i class="fas fa-vector-square"></i> 85m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Room 6 -->
+      <div class="room-card" data-category="villa" data-price="320">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=500&q=80" alt="Presidential Villa">
+        <div class="card-body">
+          <div class="card-title">
+            <h3>Presidential Villa</h3>
+            <span class="price">$320 <span>/ night</span></span>
+          </div>
+          <p class="room-desc">Our flagship multi-bedroom villa with private terrace, pool, and full luxury amenities.</p>
+          <div class="room-details">
+            <span><i class="fas fa-user"></i> 6 Guests</span>
+            <span><i class="fas fa-bed"></i> 3 Beds</span>
+            <span><i class="fas fa-vector-square"></i> 120m²</span>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="copyright">&copy; 2026 Anti. All rights reserved.</div>
+  </footer>
+
+  <script src="js/room.js">
+  </script>
+</body>
+</html>

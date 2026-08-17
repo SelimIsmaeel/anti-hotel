@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Stay - Anti Luxury Hotel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Anti</a></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#rooms">Rooms</a></li>
+        <li><a href="index.html#offers">Offers</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <span class="phone"><i class="fas fa-phone-alt"></i> +880 1234 567890</span>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1>Complete Your Reservation</h1>
+    <p>Take the first step toward your luxury experience with us.</p>
+  </section>
+
+  <!-- Booking Layout Container -->
+  <section class="container booking-container">
+    
+    <!-- Main Reservation Form -->
+    <div class="booking-form-wrapper">
+      <form id="reservationForm">
+        
+        <!-- Step 1: Stay Details -->
+        <div class="form-section">
+          <span class="step-badge">Step 1</span>
+          <h3>Dates & Guests</h3>
+          <div class="form-grid">
+            <div class="input-group">
+              <label for="booking-checkin">Check-in Date</label>
+              <input type="date" id="booking-checkin" required>
+            </div>
+            <div class="input-group">
+              <label for="booking-checkout">Check-out Date</label>
+              <input type="date" id="booking-checkout" required>
+            </div>
+            <div class="input-group">
+              <label for="adults-count">Adults</label>
+              <select id="adults-count">
+                <option value="1">1 Adult</option>
+                <option value="2" selected>2 Adults</option>
+                <option value="3">3 Adults</option>
+                <option value="4">4 Adults</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label for="children-count">Children</label>
+              <select id="children-count">
+                <option value="0" selected>0 Children</option>
+                <option value="1">1 Child</option>
+                <option value="2">2 Children</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Choose Accommodations -->
+        <div class="form-section">
+          <span class="step-badge">Step 2</span>
+          <h3>Select Room Type</h3>
+          <div class="input-group">
+            <label for="room-select">Room Category</label>
+            <select id="room-select" required>
+              <option value="90">Deluxe Room — $90 / night</option>
+              <option value="140" selected>Executive Suite — $140 / night</option>
+              <option value="180">Family Suite — $180 / night</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Step 3: Guest Contact Details -->
+        <div class="form-section">
+          <span class="step-badge">Step 3</span>
+          <h3>Guest Information</h3>
+          <div class="form-grid">
+            <div class="input-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" placeholder="John" required>
+            </div>
+            <div class="input-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" placeholder="Doe" required>
+            </div>
+            <div class="input-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+            <div class="input-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+1 234 567 8900" required>
+            </div>
+          </div>
+          <div class="input-group full-width">
+            <label for="special-requests">Special Requests (Optional)</label>
+            <textarea id="special-requests" rows="3" placeholder="Airport pickup, high floor, dietary preferences, etc."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Confirm & Pay Now</button>
+      </form>
+    </div>
+
+    <!-- Booking Summary Sidebar -->
+    <div class="booking-summary-card">
+      <h3>Booking Summary</h3>
+      <hr>
+      <div class="summary-row">
+        <span>Room Type:</span>
+        <strong id="summary-room">Executive Suite</strong>
+      </div>
+      <div class="summary-row">
+        <span>Duration:</span>
+        <strong id="summary-nights">0 Nights</strong>
+      </div>
+      <div class="summary-row">
+        <span>Rate per Night:</span>
+        <strong id="summary-rate">$140</strong>
+      </div>
+      <hr>
+      <div class="summary-row">
+        <span>Taxes & Fees (10%):</span>
+        <strong id="summary-taxes">$0</strong>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total Price:</span>
+        <strong id="summary-total">$0</strong>
+      </div>
+      <div class="security-note">
+        <i class="fas fa-lock"></i> SSL Secured & Encrypted Booking
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="copyright">&copy; 2026 Anti. All rights reserved.</div>
+  </footer>
+
+  <script src="js/booking.js">
+    
+
+  </script>
+</body>
+</html>

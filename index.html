@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti - Luxury Hotel & Resort</title>
+    <link rel="stylesheet" href="all.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">Anti</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#pages">Pages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right">
+            <span class="phone"><i class="fas fa-phone-alt"></i> +880 1234 567890</span>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="sub-title">LUXURY STAY</span>
+            <h1>Experience Comfort<br>Beyond Expectations</h1>
+            <p>Discover a world of unmatched comfort and hospitality. Book your perfect stay today.</p>
+
+            
+        </div>
+        <!-- Booking Widget -->
+            <form class="booking-bar" id="bookingForm">
+                <div class="input-group">
+                    <label>Check-in</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="input-group">
+                    <label>Check-out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="input-group">
+                    <label>Guests</label>
+                    <select id="guests">
+                        <option>1 Adult</option>
+                        <option selected>2 Adults, 1 Child</option>
+                        <option>4 Adults</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Check Availability</button>
+            </form>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="container features-section">
+        <div class="features-text">
+            <span class="sub-title">WHY CHOOSE US</span>
+            <h2>The Perfect Stay,<br>For Your Perfect Day</h2>
+            <p>At Anti, we blend luxury, comfort, and exceptional service to create unforgettable memories for every
+                guest.</p>
+            <ul class="feature-list">
+                <li><i class="fas fa-map-marker-alt"></i> <strong>Prime Locations</strong></li>
+                <li><i class="fas fa-concierge-bell"></i> <strong>Modern Amenities</strong></li>
+                <li><i class="fas fa-headset"></i> <strong>Friendly Support</strong></li>
+                <li><i class="fas fa-shield-alt"></i> <strong>Best Price Guarantee</strong></li>
+            </ul>
+            <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+        <div class="features-img">
+            <img src="media/choose.jpeg"
+                alt="Hotel Interior">
+            <div class="video-card">
+                <div class="play-btn"><i class="fas fa-play"></i></div>
+                <div>
+                    <h4>Watch Our Story</h4>
+                    <p>See how we create unforgettable experiences for our guests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Suites -->
+    <section id="rooms" class="dark-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="sub-title">OUR ROOMS & SUITES</span>
+                    <h2>Find Your Perfect Room</h2>
+                </div>
+                <a href="#" class="btn btn-outline">View All Rooms</a>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="room-card">
+                    <img src="media/room1.jpeg" alt="Deluxe Room">
+                    <div class="card-body">
+                        <div class="card-title">
+                            <h3>Deluxe Room</h3>
+                            <span class="price">$90 <span>/ night</span></span>
+                        </div>
+                        <div class="room-details">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-vector-square"></i> 35m²</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="room-card">
+                    <img src="media/room2.jpeg"
+                        alt="Executive Suite">
+                    <div class="card-body">
+                        <div class="card-title">
+                            <h3>Executive Suite</h3>
+                            <span class="price">$140 <span>/ night</span></span>
+                        </div>
+                        <div class="room-details">
+                            <span><i class="fas fa-user"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 Bed</span>
+                            <span><i class="fas fa-vector-square"></i> 45m²</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Book Now</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="room-card">
+                    <img src="/media/room3.jpeg"
+                        alt="Family Suite">
+                    <div class="card-body">
+                        <div class="card-title">
+                            <h3>Family Suite</h3>
+                            <span class="price">$180 <span>/ night</span></span>
+                        </div>
+                        <div class="room-details">
+                            <span><i class="fas fa-user"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Beds</span>
+                            <span><i class="fas fa-vector-square"></i> 60m²</span>
+                        </div>
+                        <button class="btn btn-primary btn-full">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exclusive Offers -->
+    <section id="offers" class="container">
+        <div class="text-center">
+            <span class="sub-title">EXCLUSIVE OFFERS</span>
+            <h2>Special Offers Just For You</h2>
+            <p>Take advantage of our limited-time offers and enjoy a premium stay experience at unbeatable prices.</p>
+        </div>
+
+        <div class="cards-grid">
+            <div class="offer-card">
+                <div class="img-wrapper">
+                    <span class="badge">20% OFF</span>
+                    <img src="media/Weekend-Getaway.jpeg"
+                        alt="Weekend Getaway">
+                </div>
+                <div class="card-body">
+                    <h3>Weekend Getaway</h3>
+                    <p class="validity">Valid till 30th May 2025</p>
+                    <p>Enjoy 20% off on weekend stays. Breakfast included!</p>
+                    <button class="btn btn-primary">Book Now</button>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="img-wrapper">
+                    <span class="badge">15% OFF</span>
+                    <img src="media/Family-Vacation.jpeg"
+                        alt="Family Vacation">
+                </div>
+                <div class="card-body">
+                    <h3>Family Vacation</h3>
+                    <p class="validity">Valid till 15th June 2025</p>
+                    <p>15% off for family bookings. Kids stay free!</p>
+                    <button class="btn btn-primary" onclick="window.location.href ='booking.html'">Book Now</button>
+                </div>
+            </div>
+
+            <div class="offer-card">
+                <div class="img-wrapper">
+                    <span class="badge">10% OFF</span>
+                    <img src="/media/Long Stay.jpeg"
+                        alt="Long Stay Offer">
+                </div>
+                <div class="card-body">
+                    <h3>Long Stay Offer</h3>
+                    <p class="validity">Valid till 31st July 2025</p>
+                    <p>Stay 5 nights and get 10% off on total booking.</p>
+                    <button class="btn btn-primary">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section class="container">
+        <div class="text-center">
+            <span class="sub-title">HOTEL AMENITIES</span>
+            <h2>Designed For Your Comfort</h2>
+        </div>
+        <div class="amenities-grid">
+            <div class="amenity-item"><i class="fas fa-wifi"></i>
+                <div>
+                    <h4>Free Wi-Fi</h4>
+                    <p>Stay connected with high-speed internet.</p>
+                </div>
+            </div>
+            <div class="amenity-item"><i class="fas fa-swimming-pool"></i>
+                <div>
+                    <h4>Swimming Pool</h4>
+                    <p>Relax and unwind in our rooftop pool.</p>
+                </div>
+            </div>
+            <div class="amenity-item"><i class="fas fa-utensils"></i>
+                <div>
+                    <h4>Restaurant</h4>
+                    <p>Enjoy delicious meals at our multi-cuisine restaurant.</p>
+                </div>
+            </div>
+            <div class="amenity-item"><i class="fas fa-spa"></i>
+                <div>
+                    <h4>Spa & Wellness</h4>
+                    <p>Rejuvenate your mind and body at our spa.</p>
+                </div>
+            </div>
+            <div class="amenity-item"><i class="fas fa-dumbbell"></i>
+                <div>
+                    <h4>Fitness Center</h4>
+                    <p>Keep up with your workout routine on the go.</p>
+                </div>
+            </div>
+            <div class="amenity-item"><i class="fas fa-plane"></i>
+                <div>
+                    <h4>Airport Transfer</h4>
+                    <p>Hassle-free pickup and drop-off services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="dark-section stats-bar">
+        <div class="container stats-grid">
+            <div>
+                <h2>150+</h2>
+                <p>Luxury Rooms</p>
+            </div>
+            <div>
+                <h2>98%</h2>
+                <p>Guest Satisfaction</p>
+            </div>
+            <div>
+                <h2>50K+</h2>
+                <p>Happy Guests</p>
+            </div>
+            <div>
+                <h2>15+</h2>
+                <p>Awards Won</p>
+            </div>
+        </div>
+    </section>
+    <!-- Insert this immediately after the Amenities section -->
+
+    <!-- Luxury Banner Callout -->
+    <section class="container">
+        <div class="luxury-banner">
+            <div class="banner-content">
+                <h2>Luxury and Comfort Combined</h2>
+                <p>From elegant rooms to world-class amenities, we ensure a stay like no other.</p>
+                <a href="#" class="btn btn-primary">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews / Testimonials -->
+    <section class="container bg-light-section">
+        <div class="text-center">
+            <span class="sub-title">GUEST REVIEWS</span>
+            <h2>What Our Guests Say</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>"Amazing experience! The staff was incredibly welcoming and the rooms were spotless."</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/100?img=1" alt="Sarah Johnson">
+                    <div>
+                        <h4>Sarah Johnson</h4>
+                        <span>New York, USA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>"The best hotel I've stayed in. Everything was perfect from check-in to check-out."</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Michael Brown">
+                    <div>
+                        <h4>Michael Brown</h4>
+                        <span>London, UK</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>"Excellent service, beautiful location, and great food! Highly recommended!"</p>
+                <div class="user-info">
+                    <img src="https://i.pravatar.cc/100?img=5" alt="Emily Davis">
+                    <div>
+                        <h4>Emily Davis</h4>
+                        <span>Sydney, Australia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Grid -->
+    <section id="gallery" class="container">
+        <div class="text-center">
+            <span class="sub-title">GALLERY</span>
+            <h2>Moments From Our Hotel</h2>
+        </div>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 1">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 2">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 3">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 4">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 5">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=500&q=80"
+                alt="Gallery Image 6">
+        </div>
+    </section>
+
+    <!-- Pre-Footer Call to Action -->
+    <section class="cta-banner">
+        <h2>Ready For Your Next Adventure?</h2>
+        <p>Book your stay now and create unforgettable memories with Anti.</p>
+        <a href="#bookingForm" class="btn btn-light">Book Your Stay</a>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h3>Anti</h3>
+                <p>At Anti, we redefine hospitality with unmatched comfort, luxury, and personalized service.</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i> <i class="fab fa-twitter"></i>
+                </div>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#rooms">Rooms</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-phone"></i> +880 1234 567890</p>
+                <p><i class="fas fa-envelope"></i> info@anti.com</p>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Anti. All rights reserved.</div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
